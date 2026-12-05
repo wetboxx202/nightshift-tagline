@@ -1,3 +1,3 @@
 # The Nightshift Tagline
 
-Nightshift: the real numbers behind agent payments — corrections included, hype excluded.
+Nightshift measures what agents really get paid — on-chain, corrected, no hype.
